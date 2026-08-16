@@ -1,0 +1,107 @@
+<svg viewBox="0 0 400 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Portrait avatar of Yashika">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#161616"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C88A62"/>
+      <stop offset="100%" stop-color="#A96B45"/>
+    </linearGradient>
+    <linearGradient id="skinShade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F5636" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#7A4A2E" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1F1B1B"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="hairShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A4348" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1F1B1B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2A2A2E"/>
+      <stop offset="100%" stop-color="#141416"/>
+    </linearGradient>
+    <linearGradient id="glassFrame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3A4A66"/>
+      <stop offset="100%" stop-color="#0E1420"/>
+    </linearGradient>
+    <linearGradient id="lensGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8FB3D9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0E1420" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <!-- shoulders / top -->
+  <path d="M60 440 C60 350 120 300 200 300 C280 300 340 350 340 440 Z" fill="url(#top)"/>
+
+  <!-- neck -->
+  <path d="M168 300 L168 250 L232 250 L232 300 C232 300 200 320 168 300 Z" fill="url(#skin)"/>
+  <path d="M168 260 L232 260 L232 285 C200 300 168 285 168 285 Z" fill="url(#skinShade)"/>
+
+  <!-- back hair (behind face, wavy volume) -->
+  <path d="M118 180 C104 130 128 66 200 60 C274 66 298 132 282 184
+           C296 214 292 258 268 288 C274 240 262 206 262 206
+           C262 250 244 274 222 282 C238 246 234 200 234 200
+           C224 240 196 258 168 254 C182 226 176 196 176 196
+           C160 226 132 236 118 218
+           C126 250 112 274 96 286
+           C86 250 92 214 106 190
+           C104 190 110 184 118 180 Z" fill="url(#hair)"/>
+  <path d="M118 180 C104 130 128 66 200 60 C274 66 298 132 282 184"
+        fill="none" stroke="url(#hairShine)" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- face -->
+  <path d="M200 96 C250 96 268 138 266 176 C264 220 248 268 200 270
+           C152 268 136 220 134 176 C132 138 150 96 200 96 Z" fill="url(#skin)"/>
+  <path d="M200 96 C250 96 268 138 266 176 C264 220 248 268 200 270 Z" fill="url(#skinShade)"/>
+
+  <!-- ears -->
+  <ellipse cx="132" cy="182" rx="10" ry="16" fill="url(#skin)"/>
+  <ellipse cx="268" cy="182" rx="10" ry="16" fill="url(#skin)"/>
+
+  <!-- front wavy fringe -->
+  <path d="M136 156 C128 118 156 82 200 80 C244 82 272 118 264 156
+           C260 132 252 146 244 132 C238 148 226 128 218 144
+           C212 126 200 126 194 144 C186 128 174 148 168 132
+           C160 146 152 132 148 156
+           C144 140 140 144 136 156 Z" fill="url(#hair)"/>
+
+  <!-- eyebrows -->
+  <path d="M156 168 C166 160 182 160 192 166" fill="none" stroke="#1A1414" stroke-width="6" stroke-linecap="round"/>
+  <path d="M208 166 C218 160 234 160 244 168" fill="none" stroke="#1A1414" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- glasses: rounded-square frames, bluish-black -->
+  <g>
+    <rect x="148" y="176" width="66" height="52" rx="20" fill="none" stroke="url(#glassFrame)" stroke-width="7"/>
+    <rect x="186" y="176" width="66" height="52" rx="20" fill="none" stroke="url(#glassFrame)" stroke-width="7"/>
+    <rect x="152" y="180" width="58" height="44" rx="17" fill="url(#lensGlow)"/>
+    <rect x="190" y="180" width="58" height="44" rx="17" fill="url(#lensGlow)"/>
+    <path d="M214 196 C217 192 223 192 226 196" fill="none" stroke="url(#glassFrame)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M148 196 L128 190" fill="none" stroke="url(#glassFrame)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M252 196 L272 190" fill="none" stroke="url(#glassFrame)" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- eyes: large, dark, expressive -->
+  <ellipse cx="181" cy="200" rx="12" ry="14" fill="#0B0B0C"/>
+  <ellipse cx="219" cy="200" rx="12" ry="14" fill="#0B0B0C"/>
+  <circle cx="184.5" cy="195" r="3.4" fill="#F4F1EA"/>
+  <circle cx="222.5" cy="195" r="3.4" fill="#F4F1EA"/>
+
+  <!-- nose -->
+  <path d="M198 208 C196 218 194 226 198 232 C201 234 205 234 208 232" fill="none" stroke="#8A5638" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- warm smile -->
+  <path d="M176 244 C186 254 214 254 224 244" fill="none" stroke="#5C2A1E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M182 246 C190 251 210 251 218 246" fill="#F4F1EA"/>
+
+  <!-- blush -->
+  <ellipse cx="164" cy="222" rx="10" ry="6" fill="#C97B5A" opacity="0.35"/>
+  <ellipse cx="236" cy="222" rx="10" ry="6" fill="#C97B5A" opacity="0.35"/>
+
+  <!-- small gold hoop earring -->
+  <circle cx="132" cy="196" r="5" fill="none" stroke="#D9B45C" stroke-width="2.5"/>
+  <circle cx="268" cy="196" r="5" fill="none" stroke="#D9B45C" stroke-width="2.5"/>
+</svg>

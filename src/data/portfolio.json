@@ -1,0 +1,176 @@
+{
+  "profile": {
+    "name": "Yashika Malhotra",
+    "shortName": "Yashika",
+    "tagline": "I build backend systems that hold up under load.",
+    "role": "Backend & Distributed Systems Engineer",
+    "specialization": "Backend · Distributed Systems · Real-Time ML",
+    "location": "Patiala, Punjab, India",
+    "yearsOfExperience": "2+",
+    "bio": "Computer Science undergraduate at Thapar Institute (9.42/10 CGPA) who designs backend and distributed systems from scratch, not from tutorials. Four production-grade systems shipped independently — a Kafka-based payment ledger, a multi-service route-optimization platform, a low-latency order-matching engine, and a real-time ML anomaly detector — applying zero-trust network isolation and TLS-secured service architecture throughout, plus a live event platform that held 500+ concurrent users with zero downtime.",
+    "avatarSvg": "/avatar.png",
+    "social": {
+      "github": "https://github.com/Yashika28284",
+      "instagram": "",
+      "linkedin": "https://linkedin.com/in/yashika-malhotra-b6638a372",
+      "email": "malhotrayashika125@gmail.com",
+      "phone": "+91-9878392046",
+      "website": ""
+    }
+  },
+  "skills": {
+    "categories": [
+      {
+        "name": "Languages & Frameworks",
+        "items": ["Python", "JavaScript", "TypeScript", "Node.js", "React", "Express.js", "Fastify", "FastAPI", "SQL", "C", "C++"]
+      },
+      {
+        "name": "Cloud Platforms",
+        "items": ["Neon (PostgreSQL)", "Upstash (Redis)", "Aiven (Kafka)", "Render", "Vercel"]
+      },
+      {
+        "name": "DevOps & Tools",
+        "items": ["Docker", "Git", "GitHub Actions", "Linux", "Kafka", "WebSockets", "REST APIs", "Automated Testing"]
+      },
+      {
+        "name": "Databases",
+        "items": ["PostgreSQL", "MongoDB", "MongoDB Atlas", "Redis"]
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Saturnalia — Annual Flagship Festival, Thapar Institute",
+      "role": "Technical Team Member",
+      "period": "2024 — 2025",
+      "location": "Patiala, Punjab",
+      "summary": "Shipped and maintained the festival's production web and mobile platform through peak-traffic event days.",
+      "highlights": [
+        "Shipped and maintained a production web and mobile platform supporting 500+ concurrent users, achieving zero downtime across peak-traffic event days through proactive load monitoring.",
+        "Resolved 10+ production incidents — including registration-flow bottlenecks — by conducting root-cause log analysis, cutting average registration delay.",
+        "Architected event-driven scheduling features processing live data for 500+ attendees, collaborating with a 4-person cross-functional team to ship under fixed live-event deadlines."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "routeforge",
+      "title": "RouteForge",
+      "subtitle": "Multi-stop route optimization platform",
+      "description": "A 4-service full-stack platform — React frontend, Fastify API, a Python/OR-Tools solver, and PostgreSQL/Redis — solving vehicle-routing problems via a containerized, internally-networked microservice. Deployed across Vercel, Render, and Neon with TLS-encrypted database connections, JWT-based auth, and the solver isolated as a private-network-only service for zero-trust isolation, holding sub-second solve latency for typical routes.",
+      "stack": ["React", "Fastify", "OR-Tools", "PostgreSQL", "Redis", "Docker"],
+      "role": "Solo Engineer",
+      "year": "2026",
+      "link": "https://github.com/Yashika28284/routeforge",
+      "demo": "https://route-forge-lime.vercel.app",
+      "image": "/routeforge-thumb.png",
+      "highlight": true
+    },
+    {
+      "id": "ledgerlock",
+      "title": "LedgerLock",
+      "subtitle": "Distributed exactly-once payment ledger",
+      "description": "A fault-tolerant, event-driven ledger built on Kafka with a self-healing reconciliation worker for crash recovery and payload-integrity validation. Idempotency-key enforcement delivered 100% correct duplicate-transaction rejection under concurrent load.",
+      "stack": ["PostgreSQL", "Redis", "Kafka", "Docker"],
+      "role": "Solo Engineer",
+      "year": "2026",
+      "link": "https://github.com/Yashika28284/ledgerlock",
+      "demo": "https://ledger-lock-wine.vercel.app",
+      "image": "/ledgerlock-thumb.png",
+      "highlight": true
+    },
+    {
+      "id": "marketpulse",
+      "title": "MarketPulse",
+      "subtitle": "Low-latency trading engine",
+      "description": "A price-level-map-plus-heap order book decoupled via Kafka, hitting 200K+ orders/sec with O(1) match latency. Secured with JWT-based RBAC and pre-trade risk controls, validated by 55 automated tests in CI/CD.",
+      "stack": ["Kafka", "Redis", "PostgreSQL", "Docker", "WebSocket"],
+      "role": "Solo Engineer",
+      "year": "2026",
+      "link": "https://github.com/Yashika28284/marketpulse",
+      "demo": "https://marketpulse-1-k8wu.onrender.com",
+      "image": "/marketpulse-thumb.png",
+      "highlight": false
+    },
+    {
+      "id": "streamsentry",
+      "title": "StreamSentry",
+      "subtitle": "Real-time anomaly detection engine",
+      "description": "A dual-model pipeline pairing an Isolation Forest with an autoencoder behind a FastAPI WebSocket backend, with a React + Recharts dashboard for live anomaly visualization. The Isolation Forest hit 95.8% precision at 100% recall on streaming sensor data, classifying severity in real time.",
+      "stack": ["Python", "FastAPI", "WebSocket", "scikit-learn", "TensorFlow", "React"],
+      "role": "Solo Engineer",
+      "year": "2025",
+      "link": "https://github.com/Yashika28284/StreamSentry",
+      "demo": "https://stream-sentry-iota.vercel.app",
+      "image": "/streamsentry-thumb.png",
+      "highlight": false
+    },
+    {
+      "id": "codeboard",
+      "title": "CodeBoard",
+      "subtitle": "Real-time collaborative coding platform",
+      "description": "A collaborative coding platform built for DSA interview prep — create a room and code with others live over Socket.io, with a Monaco (VS Code) editor supporting JavaScript, Python, Java, and C++. Ships with in-room chat, JWT-protected routes, and per-user solved-problem tracking against a curated DSA set.",
+      "stack": ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
+      "role": "Solo Engineer",
+      "year": "2026",
+      "link": "https://github.com/Yashika28284/Codeboard",
+      "image": "/codeboard-thumb.png",
+      "highlight": false
+    },
+    {
+      "id": "career-optimizer",
+      "title": "Career Optimizer",
+      "subtitle": "AI-powered resume ↔ job-description matcher",
+      "description": "An NLP resume optimizer that ingests a PDF resume, extracts text via Multer + pdf-parse, and scores it against a job description with TF-IDF cosine similarity plus Gemini 1.5 Flash for skill-gap reasoning. Returns an ATS score, a skill radar chart, and missing/matching keyword breakdowns.",
+      "stack": ["React", "Vite", "Node.js", "Express", "Gemini API", "Recharts"],
+      "role": "Solo Engineer",
+      "year": "2026",
+      "link": "https://github.com/Yashika28284/career-optimizer",
+      "demo": "https://career-optimizer.vercel.app",
+      "image": "/career-optimizer-thumb.png",
+      "highlight": false
+    },
+    {
+      "id": "cybershield-ai",
+      "title": "CyberShield AI",
+      "subtitle": "ML-based intrusion detection system",
+      "description": "An intrusion-detection system trained on the CICIDS2017 network-traffic dataset, benchmarking Random Forest against Logistic Regression for malicious-traffic classification. Random Forest reached 97.4% accuracy and 0.984 ROC-AUC, evaluated via confusion matrices, ROC/PR curves, and cross-validated F1.",
+      "stack": ["Python", "scikit-learn", "Pandas", "Random Forest", "Logistic Regression"],
+      "role": "Solo Engineer",
+      "year": "2025",
+      "link": "https://github.com/Yashika28284/CyberShield-AI",
+      "image": "/cybershield-thumb.png",
+      "highlight": false
+    },
+    {
+      "id": "pocketwise",
+      "title": "PocketWise",
+      "subtitle": "Full-stack personal finance tracker",
+      "description": "A personal finance tracker with a Node.js/Express REST API over MySQL and a dependency-free HTML/CSS/JS frontend. The schema layers in triggers, stored procedures, cursors, and functions on the database side to keep balances and budgets consistent without extra application-layer logic.",
+      "stack": ["Node.js", "Express", "MySQL", "JavaScript"],
+      "role": "Solo Engineer",
+      "year": "2025",
+      "link": "https://github.com/Yashika28284/Pocketwise",
+      "demo": "https://pocketwise-eta.vercel.app",
+      "image": "/pocketwise-thumb.png",
+      "highlight": false
+    }
+  ],
+  "education": [
+    {
+      "institution": "Thapar Institute of Engineering and Technology",
+      "degree": "Bachelor of Engineering in Computer Science",
+      "period": "2024 — 2028",
+      "location": "Patiala, Punjab",
+      "detail": "GPA: 9.42/10 · Data Structures & Algorithms, OOP, Database Management Systems"
+    },
+    {
+      "institution": "Innocent Hearts School",
+      "degree": "Senior Secondary (Class XII)",
+      "period": "Completed 2024",
+      "location": "Patiala, Punjab",
+      "detail": "GPA: 94.5%"
+    }
+  ],
+  "testimonials": []
+}
