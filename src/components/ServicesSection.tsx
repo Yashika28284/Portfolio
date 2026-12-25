@@ -9,35 +9,35 @@ const SERVICES = [
   {
     title: "Backend Engineering",
     description:
-      "REST and event-driven APIs with Node.js, Express, and FastAPI — designed for correctness under concurrent load, not just the happy path.",
+      "Design and develop REST APIs, authentication flows and data models, with a focus on clear interfaces, input validation and maintainability.",
     tags: ["Node.js", "Express", "FastAPI"],
     icon: Server,
   },
   {
     title: "Distributed Systems",
     description:
-      "Kafka-based event pipelines, idempotent processing, and fault-tolerant workers that recover cleanly from crashes and partial failures.",
+      "Develop event-driven applications using message queues, caching and idempotent processing, with attention to concurrency, data consistency and recovery from failures.",
     tags: ["Kafka", "Idempotency", "Fault Tolerance"],
     icon: Network,
   },
   {
-    title: "Real-Time & ML Systems",
+    title: "Real-Time Systems & Applied AI",
     description:
-      "Low-latency WebSocket backends and anomaly-detection pipelines combining classical models with deep learning for live data streams.",
-    tags: ["WebSockets", "LSTM", "Isolation Forest"],
+      "Develop applications that process live data and apply AI to practical problems, including WebSocket streaming, anomaly detection, agentic AI and retrieval-augmented generation.",
+    tags: ["WebSockets", "Machine Learning", "Agentic AI", "RAG"],
     icon: Activity,
   },
   {
     title: "Cloud & CI/CD",
     description:
-      "Dockerized services deployed across managed Postgres, Redis, and Kafka, with automated testing and GitHub Actions pipelines end to end.",
+      "Containerize services, configure cloud deployments and automate build and test workflows using Docker and GitHub Actions.",
     tags: ["Docker", "GitHub Actions", "Neon / Upstash / Aiven"],
     icon: Cloud,
   },
 ];
 
 const STATEMENT =
-  "I'm dedicated to building backend systems that hold up under real load — architecting Kafka-based ledgers, zero-trust microservices, and sub-second route solvers most people only diagram. The uptime speaks louder than the resume — explore the results.";
+  "I develop software with a focus on reliability, efficiency and maintainability. From API design and data processing to distributed architecture and deployment, I care about how systems behave under load, recover from failures and evolve over time.";
 
 export default function ServicesSection() {
   return (
@@ -65,7 +65,7 @@ export default function ServicesSection() {
 
       {/* Ported from the reference's marquee-three banner */}
       <div className="my-14">
-        <ServicesMarquee label="Services" />
+        <ServicesMarquee label="Engineering Focus" />
       </div>
 
       <div className="mx-auto max-w-6xl px-6 md:px-10">

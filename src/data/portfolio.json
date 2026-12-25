@@ -2,12 +2,12 @@
   "profile": {
     "name": "Yashika Malhotra",
     "shortName": "Yashika",
-    "tagline": "I build backend systems that hold up under load.",
-    "role": "Backend & Distributed Systems Engineer",
-    "specialization": "Backend · Distributed Systems · Real-Time ML",
+    "tagline": "I build APIs and real-time systems.",
+    "role": "Computer Engineering Student",
+    "specialization": "Backend Development · Distributed Systems · Machine Learning",
     "location": "Patiala, Punjab, India",
-    "yearsOfExperience": "2+",
-    "bio": "Computer Science undergraduate at Thapar Institute (9.42/10 CGPA) who designs backend and distributed systems from scratch, not from tutorials. Four production-grade systems shipped independently — a Kafka-based payment ledger, a multi-service route-optimization platform, a low-latency order-matching engine, and a real-time ML anomaly detector — applying zero-trust network isolation and TLS-secured service architecture throughout, plus a live event platform that held 500+ concurrent users with zero downtime.",
+    "yearsOfExperience": "",
+    "bio": "I'm a Computer Engineering undergraduate at Thapar Institute of Engineering and Technology (9.42/10 CGPA), with a strong foundation in data structures, algorithms and software engineering. My interests lie in backend development, distributed systems and applied AI, where I combine analytical problem-solving with practical system design. My experience spans independent software development, collaborative engineering at JPMorgan Chase's Code for Good hackathon and an AI for Sustainability internship. I approach engineering with curiosity, attention to detail and a commitment to building reliable, maintainable software.",
     "avatarSvg": "/avatar.png",
     "social": {
       "github": "https://github.com/Yashika28284",
@@ -40,15 +40,26 @@
   },
   "experience": [
     {
-      "company": "Saturnalia — Annual Flagship Festival, Thapar Institute",
+      "company": "1M1B (One Million for One Billion)",
+      "role": "AI for Sustainability Virtual Intern",
+      "period": "Jul 2026 – Sep 2026",
+      "location": "Remote",
+      "summary": "Internship in collaboration with IBM SkillsBuild, supported by AICTE, focused on applying AI to challenges aligned with the United Nations Sustainable Development Goals.",
+      "highlights": [
+        "Applied agentic AI and retrieval-augmented generation (RAG) techniques to sustainability-focused problem statements.",
+        "Explored responsible AI practices and approaches to developing solutions with practical social impact."
+      ]
+    },
+    {
+      "company": "Saturnalia, Thapar Institute of Engineering and Technology",
       "role": "Technical Team Member",
       "period": "2024 — 2025",
       "location": "Patiala, Punjab",
-      "summary": "Shipped and maintained the festival's production web and mobile platform through peak-traffic event days.",
+      "summary": "I helped maintain the festival's website and mobile app during live events.",
       "highlights": [
-        "Shipped and maintained a production web and mobile platform supporting 500+ concurrent users, achieving zero downtime across peak-traffic event days through proactive load monitoring.",
-        "Resolved 10+ production incidents — including registration-flow bottlenecks — by conducting root-cause log analysis, cutting average registration delay.",
-        "Architected event-driven scheduling features processing live data for 500+ attendees, collaborating with a 4-person cross-functional team to ship under fixed live-event deadlines."
+        "Monitored the website and mobile app during peak registration periods.",
+        "Reviewed application logs to trace and resolve registration delays.",
+        "Worked with the technical team to update event schedules as details changed."
       ]
     }
   ],
@@ -56,8 +67,8 @@
     {
       "id": "routeforge",
       "title": "RouteForge",
-      "subtitle": "Multi-stop route optimization platform",
-      "description": "A 4-service full-stack platform — React frontend, Fastify API, a Python/OR-Tools solver, and PostgreSQL/Redis — solving vehicle-routing problems via a containerized, internally-networked microservice. Deployed across Vercel, Render, and Neon with TLS-encrypted database connections, JWT-based auth, and the solver isolated as a private-network-only service for zero-trust isolation, holding sub-second solve latency for typical routes.",
+      "subtitle": "Multi-stop delivery route planner",
+      "description": "RouteForge uses OSRM travel times and Google OR-Tools to plan up to 10 stops for one driver. Drivers can compare the suggested route with their original stop order on a map.",
       "stack": ["React", "Fastify", "OR-Tools", "PostgreSQL", "Redis", "Docker"],
       "role": "Solo Engineer",
       "year": "2026",
@@ -69,8 +80,8 @@
     {
       "id": "ledgerlock",
       "title": "LedgerLock",
-      "subtitle": "Distributed exactly-once payment ledger",
-      "description": "A fault-tolerant, event-driven ledger built on Kafka with a self-healing reconciliation worker for crash recovery and payload-integrity validation. Idempotency-key enforcement delivered 100% correct duplicate-transaction rejection under concurrent load.",
+      "subtitle": "Payment ledger with duplicate request handling",
+      "description": "LedgerLock uses idempotency keys to identify repeat payment requests. A background worker marks stalled requests as failed. The demo lets you send 50 requests with the same key and inspect the results.",
       "stack": ["PostgreSQL", "Redis", "Kafka", "Docker"],
       "role": "Solo Engineer",
       "year": "2026",
@@ -82,8 +93,8 @@
     {
       "id": "marketpulse",
       "title": "MarketPulse",
-      "subtitle": "Low-latency trading engine",
-      "description": "A price-level-map-plus-heap order book decoupled via Kafka, hitting 200K+ orders/sec with O(1) match latency. Secured with JWT-based RBAC and pre-trade risk controls, validated by 55 automated tests in CI/CD.",
+      "subtitle": "Order matching by price and arrival time",
+      "description": "MarketPulse matches orders at the best available price, prioritizing earlier orders at the same price. Kafka queues incoming orders, and WebSockets stream market updates to a React dashboard.",
       "stack": ["Kafka", "Redis", "PostgreSQL", "Docker", "WebSocket"],
       "role": "Solo Engineer",
       "year": "2026",
@@ -95,8 +106,8 @@
     {
       "id": "streamsentry",
       "title": "StreamSentry",
-      "subtitle": "Real-time anomaly detection engine",
-      "description": "A dual-model pipeline pairing an Isolation Forest with an autoencoder behind a FastAPI WebSocket backend, with a React + Recharts dashboard for live anomaly visualization. The Isolation Forest hit 95.8% precision at 100% recall on streaming sensor data, classifying severity in real time.",
+      "subtitle": "Real-time sensor anomaly detection",
+      "description": "StreamSentry uses an Isolation Forest and an autoencoder to flag unusual sensor readings. FastAPI streams predictions over WebSockets to a live dashboard.",
       "stack": ["Python", "FastAPI", "WebSocket", "scikit-learn", "TensorFlow", "React"],
       "role": "Solo Engineer",
       "year": "2025",
@@ -108,8 +119,8 @@
     {
       "id": "codeboard",
       "title": "CodeBoard",
-      "subtitle": "Real-time collaborative coding platform",
-      "description": "A collaborative coding platform built for DSA interview prep — create a room and code with others live over Socket.io, with a Monaco (VS Code) editor supporting JavaScript, Python, Java, and C++. Ships with in-room chat, JWT-protected routes, and per-user solved-problem tracking against a curated DSA set.",
+      "subtitle": "Collaborative coding for interview practice",
+      "description": "CodeBoard lets interview partners edit code together, chat in a shared room and track solved problems. The editor supports JavaScript, Python, Java and C++.",
       "stack": ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
       "role": "Solo Engineer",
       "year": "2026",
@@ -120,8 +131,8 @@
     {
       "id": "career-optimizer",
       "title": "Career Optimizer",
-      "subtitle": "AI-powered resume ↔ job-description matcher",
-      "description": "An NLP resume optimizer that ingests a PDF resume, extracts text via Multer + pdf-parse, and scores it against a job description with TF-IDF cosine similarity plus Gemini 1.5 Flash for skill-gap reasoning. Returns an ATS score, a skill radar chart, and missing/matching keyword breakdowns.",
+      "subtitle": "Resume and job description comparison",
+      "description": "Career Optimizer compares a PDF resume with a job description using cosine similarity. It highlights matching keywords and uses Gemini to suggest skills worth reviewing.",
       "stack": ["React", "Vite", "Node.js", "Express", "Gemini API", "Recharts"],
       "role": "Solo Engineer",
       "year": "2026",
@@ -133,8 +144,8 @@
     {
       "id": "cybershield-ai",
       "title": "CyberShield AI",
-      "subtitle": "ML-based intrusion detection system",
-      "description": "An intrusion-detection system trained on the CICIDS2017 network-traffic dataset, benchmarking Random Forest against Logistic Regression for malicious-traffic classification. Random Forest reached 97.4% accuracy and 0.984 ROC-AUC, evaluated via confusion matrices, ROC/PR curves, and cross-validated F1.",
+      "subtitle": "Network traffic classification",
+      "description": "CyberShield AI compares Random Forest and logistic regression models on the CICIDS2017 dataset. Confusion matrices and precision-recall curves show how each model distinguishes malicious traffic from normal activity.",
       "stack": ["Python", "scikit-learn", "Pandas", "Random Forest", "Logistic Regression"],
       "role": "Solo Engineer",
       "year": "2025",
@@ -145,8 +156,8 @@
     {
       "id": "pocketwise",
       "title": "PocketWise",
-      "subtitle": "Full-stack personal finance tracker",
-      "description": "A personal finance tracker with a Node.js/Express REST API over MySQL and a dependency-free HTML/CSS/JS frontend. The schema layers in triggers, stored procedures, cursors, and functions on the database side to keep balances and budgets consistent without extra application-layer logic.",
+      "subtitle": "Personal finance tracker",
+      "description": "PocketWise tracks expenses and budgets through a JavaScript interface. An Express API connects to MySQL, where triggers and stored procedures update balances.",
       "stack": ["Node.js", "Express", "MySQL", "JavaScript"],
       "role": "Solo Engineer",
       "year": "2025",
@@ -159,17 +170,17 @@
   "education": [
     {
       "institution": "Thapar Institute of Engineering and Technology",
-      "degree": "Bachelor of Engineering in Computer Science",
+      "degree": "Computer Engineering",
       "period": "2024 — 2028",
       "location": "Patiala, Punjab",
-      "detail": "GPA: 9.42/10 · Data Structures & Algorithms, OOP, Database Management Systems"
+      "detail": "CGPA: 9.42/10 · Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems"
     },
     {
       "institution": "Innocent Hearts School",
       "degree": "Senior Secondary (Class XII)",
       "period": "Completed 2024",
       "location": "Patiala, Punjab",
-      "detail": "GPA: 94.5%"
+      "detail": "Class XII score: 94.5%"
     }
   ],
   "testimonials": []

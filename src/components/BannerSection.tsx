@@ -201,8 +201,8 @@ export default function BannerSection() {
   const { profile, skills, projects } = usePortfolio();
 
   const specialties = skills.categories.slice(0, 5).map((c) => c.name);
-  const totalConcurrentUsers = 500; // from experience highlights — real, shipped number
-  const systemsShipped = projects.length;
+  const demoCount = projects.filter((project) => project.demo).length;
+  const projectCount = projects.length;
 
   const heroWords = ["SOFTWARE", "DEVELOPER", profile.shortName.toUpperCase()];
   const { text: heroText, introDone } = useIntroMorphChain(heroWords);
@@ -297,16 +297,16 @@ export default function BannerSection() {
             style={{ background: "var(--color-card)", border: "1px solid var(--color-border)" }}
           >
             <h4 className="accent-gradient-text mb-1 text-3xl leading-none font-bold">
-              <CountUp end={systemsShipped} />
+              <CountUp end={projectCount} />
             </h4>
-            <p className="text-xs font-medium text-[var(--color-muted)]">Production Systems Shipped</p>
+            <p className="text-xs font-medium text-[var(--color-muted)]">Portfolio Projects</p>
           </div>
 
           <div className="-ml-4 rounded-2xl bg-[linear-gradient(120deg,#a855f7_0%,#ec4899_50%,#f97316_100%)] p-4">
             <h4 className="mb-1 text-3xl leading-none font-bold text-black">
-              <CountUp end={totalConcurrentUsers} suffix="+" />
+              <CountUp end={demoCount} />
             </h4>
-            <p className="text-xs font-medium text-black/70">Concurrent Users Handled, Zero Downtime</p>
+            <p className="text-xs font-medium text-black/70">Projects with Demo Links</p>
           </div>
         </motion.div>
       </div>
